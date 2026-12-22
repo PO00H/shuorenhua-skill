@@ -1,0 +1,4 @@
+interface:
+  display_name: "说人话"
+  short_description: "通用中文去 AI 味与排版风格规范：逻辑清晰、结构合理、主谓宾完整"
+  default_prompt: "请使用 $shuorenhua，按逻辑清晰、去 AI 味、主谓宾完整且结构易读的中文风格整理或改写以下内容。"
